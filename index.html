@@ -1,0 +1,124 @@
+<!doctype html>
+<head>
+  
+  <title>Autobiografía - Mariangel Aguilar</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#ffd4e5;
+    }
+
+    .contenedor{
+      max-width:800px;
+      margin:auto;
+      padding:20px;
+    }
+
+    h1{text-align:center;}
+    .foto{
+      width:120px;height:120px;
+      border-radius:50%;
+      overflow:hidden;
+      margin:15px auto;
+      border:3px solid white;
+    }
+
+    .foto img{width:100%;height:100%;object-fit:cover;}
+    .caja{
+      background:white;
+      padding:20px;
+      margin-bottom:20px;
+      border-radius:10px;
+    }
+    h2{color:#ff69b4;}
+    .imagen{
+      max-width:300px;
+      margin:15px auto;
+    }
+    .imagen img{width:100%;border-radius:8px;}
+    .juegos{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:10px;
+      margin-top:15px;
+    }
+    .juegos div{text-align:center;}
+    .juegos img{
+      width:100%;
+      height:120px;
+      object-fit:cover;
+      border-radius:5px;
+    }
+    ul{list-style:none;padding:0;}
+    li{display:flex;align-items:center;gap:10px;margin:10px 0;}
+    li img{width:100px;height:100px;border-radius:20px;}
+    @media(max-width:600px){
+      .juegos{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+
+<body>
+<div class="contenedor">
+
+  <h1>Mariangel Aguilar</h1>
+  <div class="foto">
+    <img src="mari.jpg">
+  </div>
+
+  <div class="caja">
+    <h2>📅 Información Personal</h2>
+    <p><b>Cumpleaños:</b></p>
+	<p>25 de diciembre</p>
+    <p><b>Bachiller:</b></p>
+	<p>Ciencias</p>
+  </div>
+
+  <div class="caja">
+    <h2>🍽️ Comida Favorita</h2>
+    <p>Pollo en salsa blanca</p>
+    <div class="imagen">
+      <img src="https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8">
+    </div>
+  </div>
+
+  <div class="caja">
+    <h2>📺 Serie Favorita</h2>
+    <p>Stranger Things</p>
+    <div class="imagen">
+      <img src="https://i0.wp.com/es.hollywoodreporter.com/wp-content/uploads/2025/10/Esto-es-todo-lo-que-sabemos-sobre-la-ultima-temporada-de-Stranger-Things.jpg">
+    </div>
+  </div>
+
+  <div class="caja">
+    <h2>🎮 Pasatiempos</h2>
+    <p>
+      Me gusta jugar juegos de historia en la playstation como 
+      The Last of Us, Hogwarts Legacy y Mortal Kombat. 
+      Antes jugaba voleibol, pero ya casi no.
+    </p>
+
+    <div class="juegos">
+      <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShlk5r5xaPZ_Uxfv10J8189dYUmSKSNzD1tg&s"><p>The Last of Us</p></div>
+      <div><img src="https://www.hogwartslegacy.com/images/share.jpg"><p>Hogwarts Legacy</p></div>
+      <div><img src="https://i0.wp.com/www.pcmrace.com/wp-content/uploads/2025/05/MK1-DE_05-14-25.jpg"><p>Mortal Kombat</p></div>
+      <div><img src="https://www.fundeu.es/wp-content/uploads/2021/01/voleibol-webefesptwelve224491.jpg"><p>Voleibol</p></div>
+    </div>
+  </div>
+
+  <div class="caja">
+    <h2>✈️ Lugares para Vacaciones</h2>
+    <ul>
+      <li><img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9"><span>Italia</span></li>
+      <li><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c"><span>Dubai</span></li>
+      <li><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e"><span>Japón</span></li>
+      <li><img src="https://images.unsplash.com/photo-1513326738677-b964603b136d"><span>Rusia</span></li>
+    </ul>
+  </div>
+
+</div>
+</body>
+</html>
+
